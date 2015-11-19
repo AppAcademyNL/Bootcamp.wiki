@@ -66,7 +66,7 @@ Feature Prioritisation: http://www.productplan.com/strategies-prioritize-product
 Gamestorming: http://gamestorming.com    
 
 ## Inspiration  
-UI design 
+UI design   
 http://uxarchive.com/  
 http://www.mobile-patterns.com  
 http://pttrns.com/  
