@@ -80,4 +80,3 @@ http://www.appanimations.com
 ## Collect your own
 www.evernote.com  
 https://gimmebar.com/  
-https://icebergs.com/  
