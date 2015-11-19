@@ -66,5 +66,15 @@ Feature Prioritisation: http://www.productplan.com/strategies-prioritize-product
 Gamestorming: http://gamestorming.com    
 
 ## Inspiration
-App Animation: http://capptivate.co   
-App Animation: http://www.appanimations.com   
+App Animation   
+http://capptivate.co     
+http://www.appanimations.com   
+
+http://graphicdesignjunction.com/2013/05/beautiful-mobile-ui-design-with-amazing-user-experience/  
+http://uxpatterns.org  
+http://uxarchive.com/  
+http://www.mobile-patterns.com  
+http://pttrns.com/  
+http://inspired-ui.com/  
+http://www.lovelyui.com/  
+www.dribbble.com  
