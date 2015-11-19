@@ -69,7 +69,7 @@ Gamestorming: http://gamestorming.com
 App Animation   
 http://capptivate.co     
 http://www.appanimations.com   
-
+Other  
 http://graphicdesignjunction.com/2013/05/beautiful-mobile-ui-design-with-amazing-user-experience/  
 http://uxpatterns.org  
 http://uxarchive.com/  
