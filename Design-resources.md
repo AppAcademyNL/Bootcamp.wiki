@@ -72,6 +72,7 @@ http://www.mobile-patterns.com
 http://pttrns.com/  
 http://inspired-ui.com/  
 http://www.lovelyui.com/  
+Design  
 www.dribbble.com  
 App Animation   
 http://capptivate.co     
