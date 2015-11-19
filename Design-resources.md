@@ -65,16 +65,19 @@ Brainstorming: http://www.fastcodesign.com/3034772/innovation-by-design/note-and
 Feature Prioritisation: http://www.productplan.com/strategies-prioritize-product-features/    
 Gamestorming: http://gamestorming.com    
 
-## Inspiration
-App Animation   
-http://capptivate.co     
-http://www.appanimations.com   
-Other  
-http://graphicdesignjunction.com/2013/05/beautiful-mobile-ui-design-with-amazing-user-experience/  
-http://uxpatterns.org  
+## Inspiration  
+UI design 
 http://uxarchive.com/  
 http://www.mobile-patterns.com  
 http://pttrns.com/  
 http://inspired-ui.com/  
 http://www.lovelyui.com/  
 www.dribbble.com  
+App Animation   
+http://capptivate.co     
+http://www.appanimations.com 
+
+## Collect your own
+www.evernote.com  
+https://gimmebar.com/  
+https://icebergs.com/  
