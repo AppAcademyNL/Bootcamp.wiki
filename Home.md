@@ -4,3 +4,5 @@ Welcome to the Bootcamp wiki!
 
 ***
 [[Design Resources|Design-resources]]
+
+[[Navigation---locations-and-maps]]
