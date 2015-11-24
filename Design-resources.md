@@ -40,13 +40,16 @@ http://www.creativebloq.com/netmag/steve-krug-diy-usability-testing-6116958
 
 ## Design guide:
 iOS 9 guidelines: https://designcode.io/iosdesign-guidelines
-complete Human Interface Guideline (HIG): https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/
+complete Human Interface Guideline (HIG): https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/  
+
+## Design for Mobile
+http://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/
+  
 
 ## Wearables:
 https://en.wikipedia.org/wiki/Timex_Datalink      
 http://www.wearables.com      
 http://www.smashingmagazine.com/2015/10/getting-started-wearables-plan-build-design/        
-
 
 ## Apple Watch:
 https://developer.apple.com/watchkit/        
