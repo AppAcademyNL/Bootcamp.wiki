@@ -19,9 +19,9 @@ Doug Engelbart - first ever demo of GUI: [sloan.stanford.edu/mousesite/1968Demo.
 ## Flows & Wireframes
 Article on Task Flows: http://www.uxmatters.com/mt/archives/2015/03/tools-for-mobile-ux-design-task-flows.php    
 List of free online wireframing tools: http://designscrazed.org/best-free-wireframe-tools/    
-Task Flow Tool: https://www.lucidchart.com     
-
-
+Task Flow Tool: https://www.lucidchart.com   
+Flow elements: http://www.jjg.net/ia/visvocab/#page
+  
 ## Prototyping:
 tools for phone:    
 www.protomoto.com/phone/   
@@ -43,14 +43,25 @@ iOS 9 guidelines: https://designcode.io/iosdesign-guidelines
 complete Human Interface Guideline (HIG): https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/  
 
 ## Design for Mobile
-http://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/
+Touch for design: http://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/
+color theory: http://www.smashingmagazine.com/2010/01/28/color-theory-for-designers-part-1-the-meaning-of-color/
+Design basics: https://hackdesign.org/lessons
+###Screen sizes: 
+Very useful iOS resolutions: http://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions
+http://screensiz.es/
+http://www.teehanlax.com/blog/density-converter/
+###Animation:
+http://www.ui-transitions.com/
+http://capptivate.co/
   
-
+## users 
+Users why's: http://image.slidesharecdn.com/lsmuxcustexprecdata-120928173616-phpapp02/95/lean-ux-customer-exploration-8-728.jpg?cb=1415385238
+Creating persona's: http://www.smashingmagazine.com/2014/08/a-closer-look-at-personas-part-1/
+    
 ## Wearables:
 https://en.wikipedia.org/wiki/Timex_Datalink      
 http://www.wearables.com      
-http://www.smashingmagazine.com/2015/10/getting-started-wearables-plan-build-design/        
-
+http://www.smashingmagazine.com/2015/10/getting-started-wearables-plan-build-design/
 ## Apple Watch:
 https://developer.apple.com/watchkit/        
 https://developer.apple.com/library/prerelease/ios/documentation/General/Conceptual/WatchKitProgrammingGuide/        
