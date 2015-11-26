@@ -53,6 +53,9 @@ http://www.teehanlax.com/blog/density-converter/
 ###Animation:
 http://www.ui-transitions.com/
 http://capptivate.co/
+###Icons
+Font Awesome: http://fortawesome.github.io/Font-Awesome/icons/
+Material design (Google): https://materialdesignicons.com/
   
 ## users 
 Users why's: http://image.slidesharecdn.com/lsmuxcustexprecdata-120928173616-phpapp02/95/lean-ux-customer-exploration-8-728.jpg?cb=1415385238
