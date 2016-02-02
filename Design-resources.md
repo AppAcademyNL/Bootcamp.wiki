@@ -53,9 +53,12 @@ Design basics: https://hackdesign.org/lessons
 Very useful iOS resolutions: http://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions
 http://screensiz.es/
 http://www.teehanlax.com/blog/density-converter/
+
 ###Animation:
-http://www.ui-transitions.com/
-http://capptivate.co/
+http://www.ui-transitions.com/  
+http://capptivate.co/  
+https://vimeo.com/86763511#t=590s
+
 ###Icons
 Font Awesome: http://fortawesome.github.io/Font-Awesome/icons/
 Material design (Google): https://materialdesignicons.com/
