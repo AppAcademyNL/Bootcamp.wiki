@@ -42,6 +42,9 @@ http://www.creativebloq.com/netmag/steve-krug-diy-usability-testing-6116958
 iOS 9 guidelines: https://designcode.io/iosdesign-guidelines
 complete Human Interface Guideline (HIG): https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/  
 
+## Design principles, design theory:
+https://www.youtube.com/watch?v=z2exxj4COhU
+
 ## Design for Mobile
 Touch for design: http://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/
 color theory: http://www.smashingmagazine.com/2010/01/28/color-theory-for-designers-part-1-the-meaning-of-color/
