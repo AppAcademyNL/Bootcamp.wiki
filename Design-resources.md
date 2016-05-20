@@ -46,12 +46,13 @@ complete Human Interface Guideline (HIG): https://developer.apple.com/library/io
 https://www.youtube.com/watch?v=z2exxj4COhU
 
 ## Design for Mobile
-Touch for design: http://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/
-color theory: http://www.smashingmagazine.com/2010/01/28/color-theory-for-designers-part-1-the-meaning-of-color/
+Touch for design: http://www.smashingmagazine.com/2012/02/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/  
+Gestures: http://www.lukew.com/ff/entry.asp?1071  
+color theory: http://www.smashingmagazine.com/2010/01/28/color-theory-for-designers-part-1-the-meaning-of-color/  
 Design basics: https://hackdesign.org/lessons
-###Screen sizes: 
+###Screen sizes:   
 Very useful iOS resolutions: http://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions
-http://screensiz.es/
+http://screensiz.es/  
 http://www.teehanlax.com/blog/density-converter/
 
 ###Animation:
@@ -77,10 +78,8 @@ https://developer.apple.com/library/prerelease/ios/documentation/General/Concept
 https://developer.apple.com/watch/human-interface-guidelines/        
 http://www.livescience.com/topics/wearable-technology/        
 
-
 ## John Cleese on Creativity:
 https://www.youtube.com/watch?v=Qby0ed4aVpo       
-
 
 ## Time management & productivity
 Pomodoro Technique: http://pomodorotechnique.com     
